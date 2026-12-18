@@ -4,7 +4,7 @@ LLM benchmark on the 120th Japanese Medical Licensing Examination (Feb 7-8, 2026
 
 400 questions (302 text-only + 98 with clinical images) structured as JSON with ground-truth answers.
 
-Previous year (119th): [IgakuQA119](https://github.com/naoto-iwase/IgakuQA119) (Feb 8-9, 2025)
+Previous year (119th): [IgakuQA119](https://github.com/OpenIgaku/IgakuQA119) (Feb 8-9, 2025)
 
 Interactive Viewer: https://jmle2026-bench.streamlit.app
 
